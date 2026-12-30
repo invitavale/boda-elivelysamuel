@@ -12,21 +12,21 @@
     <meta property="og:url" content="https://invitavale.com/boda-elivelysamuel/">
     <meta property="og:title" content="Elivel & Samuel · ¡Nos casamos!">
     <meta property="og:description" content="19 de marzo de 2027 · Te invitamos a celebrar nuestra boda 💍">
-    <meta property="og:image" content="https://invitavale.com/boda-elivelysamuel/og-portada.jpg?v=20">
-    <meta property="og:image:secure_url" content="https://invitavale.com/boda-elivelysamuel/og-portada.jpg?v=20">
+    <meta property="og:image" content="https://invitavale.com/boda-elivelysamuel/og-portada.jpg?v=22">
+    <meta property="og:image:secure_url" content="https://invitavale.com/boda-elivelysamuel/og-portada.jpg?v=22">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="es_DO">
     <meta property="og:image:alt" content="Sobre verde oliva con sello dorado, Elivel &amp; Samuel, 19 de marzo de 2027">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://invitavale.com/boda-elivelysamuel/og-portada.jpg?v=20">
+    <meta name="twitter:image" content="https://invitavale.com/boda-elivelysamuel/og-portada.jpg?v=22">
 
     <link rel="preload" as="image" href="img/sobre-solapa-jm.webp">
     <link rel="preload" as="image" href="img/sobre-cuerpo-jm.webp">
-    <link rel="preload" as="image" href="img/sello-es.webp">
+    <link rel="preload" as="image" href="img/sello-es.webp?v=2">
     <link rel="preload" as="image" href="img/verde.jpg">
-    <link rel="preload" as="image" href="img/arco-foto.webp">
+    <link rel="preload" as="image" href="img/arco-foto.webp?v=2">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Great+Vibes&family=Cormorant+SC:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
@@ -37,6 +37,12 @@
         .sec-adultos { margin: 3.2rem 0 3.4rem; } .sec-adultos .v-caps { font-family: var(--caps); font-size: 1.15rem; }
         .cuenta-item + .cuenta-item { border-top: 1px solid rgba(46,46,42,.25); padding-top: .5rem; margin-top: .3rem; }
         .c-nombre { font-weight: 600; } .papel-transf { width: 66%; margin-left: 30%; } .etq-vest { cursor: default; }
+        .ic-nombres, .p-nombres { font-family: var(--names); letter-spacing: 0; font-size: clamp(2.5rem, 11.5vw, 3.1rem); line-height: 1.15; }
+        .p-nombres { margin-bottom: .3rem; }
+        .v-duo { display: grid; grid-template-columns: 2fr 3fr; margin-top: .5rem; }
+        .v-duo > div { padding: 0 .35rem; } .v-duo > div + div { border-left: 1px solid rgba(243,241,232,.6); }
+        .v-duo img { height: 118px; width: auto; max-width: 100%; object-fit: contain; margin: .15rem auto .35rem; filter: drop-shadow(0 3px 4px rgba(0,0,0,.35)); }
+        .v-que { font-size: .78rem; line-height: 1.2; }
         .ip-nombres:empty { display: none; } .con-invitado .ic-pases { min-height: 0; }
         .m-esquina { width: 27%; } .sec-lugares .frase-sm { font-style: italic; }
     </style>
@@ -46,18 +52,18 @@
     <!-- ===== INTRO: sobre cerrado que se abre ahí mismo ===== -->
     <div id="introOverlay" class="intro con-invitado" role="button" aria-label="Toca el sello para abrir la invitación">
         <div class="intro-card">
-            <img class="ic-hoja ic-hoja-1" src="img/hoja-roja.webp" alt="" aria-hidden="true">
-            <img class="ic-hoja ic-hoja-2" src="img/hoja-roja.webp" alt="" aria-hidden="true">
+            <img class="ic-hoja ic-hoja-1" src="img/hoja-blanca.webp" alt="" aria-hidden="true">
+            <img class="ic-hoja ic-hoja-2" src="img/hoja-blanca.webp" alt="" aria-hidden="true">
 
             <p class="ic-kicker">Nuestra boda</p>
-            <h1 class="ic-nombres"><span class="ini">E</span>livel <span class="amp">&amp;</span> <span class="ini">S</span>amuel</h1>
+            <h1 class="ic-nombres">Elivel &amp; Samuel</h1>
             <p class="ic-fecha">19 de Marzo, 2027</p>
 
             <div class="sobre" id="sobre">
-                <img class="sobre-arco" id="sobreArco" src="img/arco-foto.webp" alt="" aria-hidden="true">
+                <img class="sobre-arco" id="sobreArco" src="img/arco-foto.webp?v=2" alt="" aria-hidden="true">
                 <img class="sobre-cuerpo" src="img/sobre-cuerpo-jm.webp" alt="" aria-hidden="true">
                 <img class="sobre-solapa" src="img/sobre-solapa-jm.webp" alt="" aria-hidden="true">
-                <img class="sobre-sello" src="img/sello-es.webp" alt="" aria-hidden="true">
+                <img class="sobre-sello" src="img/sello-es.webp?v=2" alt="" aria-hidden="true">
                 <svg class="ic-flecha" viewBox="0 0 70 60" aria-hidden="true"><path d="M8 58c-6-6-4-16 4-16s8 10 1 10-6-12 4-18c8-5 18-10 34-20" fill="none" stroke="#E2C574" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round"/><path d="M52 8l9-4-3 9z" fill="#E2C574"/></svg>
             </div>
 
@@ -79,17 +85,17 @@
             <svg id="volumeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none"></svg>
         </button>
     </div>
-    <audio id="bgMusic" src="musica-fondo.mp3?v=2" preload="auto" loop playsinline></audio>
+    <audio id="bgMusic" src="musica-fondo.mp3?v=3" preload="auto" loop playsinline></audio>
 
     <main class="content musgo">
-        <img class="m-deco m-esquina" src="img/m-flores-esquina.webp" alt="" aria-hidden="true">
+        <img class="m-deco m-esquina" src="img/flores-blancas.webp" alt="" aria-hidden="true">
 
         <!-- 1. PORTADA: nombres + arco con sobre -->
         <section class="sec sec-portada">
-            <h2 class="p-nombres rv"><span class="ini">E</span>livel <span class="amp">&amp;</span> <span class="ini">S</span>amuel</h2>
+            <h2 class="p-nombres rv">Elivel &amp; Samuel</h2>
             <div class="arco-wrap" id="arcoPortada">
-                <img class="m-deco m-cala" src="img/m-cala.webp" alt="" aria-hidden="true">
-                <img class="arco-v" src="img/arco-foto.webp" alt="Elivel y Samuel en un jardín, dentro de un sobre verde con sello dorado">
+                <img class="m-deco m-cala" src="img/cala-blanca.webp" alt="" aria-hidden="true">
+                <img class="arco-v" src="img/arco-foto.webp?v=2" alt="Elivel y Samuel en un jardín, dentro de un sobre verde con sello dorado">
             </div>
         </section>
 
@@ -120,7 +126,7 @@
                 <p class="f-cal-tit" id="calTitulo">Marzo 2027</p>
                 <div class="calendario" id="calendario" aria-hidden="true"></div>
             </div>
-            <img class="hoja-flot hf-fecha m-flor" src="img/m-rama.webp" alt="" aria-hidden="true">
+            <img class="hoja-flot hf-fecha m-flor" src="img/rama-verde.webp" alt="" aria-hidden="true">
         </section>
 
         <!-- 4. CEREMONIA Y RECEPCIÓN -->
@@ -167,15 +173,16 @@
         <section class="sec sec-vestimenta">
             <div class="verde verde-vest rv">
                 <h2 class="v-caps">Formal</h2>
-                <div class="v-fila">
-                    <div class="v-lado">
+                <div class="v-duo">
+                    <div>
                         <p class="v-script">Hombres</p>
-                        <ul><li>Traje</li></ul>
+                        <img src="img/vest-ellos.webp" alt="Dos ejemplos: traje azul marino y traje gris">
+                        <p class="v-que">Traje</p>
                     </div>
-                    <div class="v-figura"><img src="img/pareja-color.webp?v=2" alt="Pareja vestida de gala: él de traje y ella de vestido largo"></div>
-                    <div class="v-lado">
+                    <div>
                         <p class="v-script">Mujeres</p>
-                        <ul><li>Vestido largo elegante</li></ul>
+                        <img src="img/vest-ellas.webp" alt="Tres ejemplos de vestido: vino, rosado y negro">
+                        <p class="v-que">Vestido largo elegante</p>
                     </div>
                 </div>
                 <p class="v-nota">Agradecemos evitar los colores blanco, beige y champán, reservados para los novios.</p>
@@ -207,7 +214,7 @@
                     </div>
                     <p class="r-texto">Recuerda enviar tu comprobante de pago. ¡Gracias por acompañarnos!</p>
                 </div>
-                <img class="hoja-flot hf-regalo" src="img/hoja-roja.webp" alt="" aria-hidden="true">
+                <img class="hoja-flot hf-regalo" src="img/hoja-blanca.webp" alt="" aria-hidden="true">
             </div>
         </section>
 
@@ -223,19 +230,19 @@
                 <div class="a-qr"><img src="img/qr-album.png?v=2" alt="Código QR del álbum compartido de fotos" width="300" height="300"></div>
                 <a class="btn-borde a-btn" href="https://photos.app.goo.gl/JbJYbbENQaUfsKLd6" target="_blank" rel="noopener">Abrir álbum compartido</a>
             </div>
-            <img class="hoja-flot hf-album m-flor" src="img/m-anturio.webp" alt="" aria-hidden="true">
+            <img class="hoja-flot hf-album m-flor" src="img/anturio-blanco.webp" alt="" aria-hidden="true">
         </section>
 
         <!-- 10. CONFIRMAR ASISTENCIA (arco con tarjeta encima) -->
         <section class="sec sec-asistencia">
             <div class="rsvp-arco rv">
-                <img class="arco-rsvp" src="img/arco-verde.webp" alt="" aria-hidden="true">
+                <img class="arco-rsvp" src="img/arco-verde.webp?v=2" alt="" aria-hidden="true">
                 <div class="papel papel-rsvp" id="papelRsvp">
                     <p class="tit-caps">Confirmar asistencia</p>
                     <p class="r-texto">Por favor confirma antes del 1 de marzo de 2027</p>
                     <a class="btn-borde" target="_blank" rel="noopener" href="https://wa.me/18294041711?text=Buenas%2C%20por%20medio%20de%20este%20mensaje%20confirmo%20mi%20asistencia%20a%20la%20boda.">Confirmar por WhatsApp</a>
                 </div>
-                <img class="arco-rsvp-frente" src="img/arco-es-frente.webp" alt="" aria-hidden="true">
+                <img class="arco-rsvp-frente" src="img/arco-es-frente.webp?v=2" alt="" aria-hidden="true">
             </div>
         </section>
 
